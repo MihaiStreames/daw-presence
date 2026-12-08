@@ -2,10 +2,11 @@
 
 Discord Rich Presence for your DAW. Polls running processes, extracts the project name from the window title, and pushes it to Discord. Under 2 MB, no runtime deps, no bloat.
 
-[![Release](https://img.shields.io/github/v/release/MihaiStreames/DAWPresence?label=release)](https://github.com/MihaiStreames/DAWPresence/releases)
-[![Platform](https://img.shields.io/badge/platform-windows-0078D6)](https://github.com/MihaiStreames/DAWPresence/issues/1)
-[![CI](https://github.com/MihaiStreames/DAWPresence/actions/workflows/ci.yml/badge.svg)](https://github.com/MihaiStreames/DAWPresence/actions/workflows/ci.yml)
-[![License](https://img.shields.io/github/license/MihaiStreames/DAWPresence?label=license)](LICENSE)
+[![Rust](https://img.shields.io/badge/2024-dea584?logo=rust&logoColor=white)](https://doc.rust-lang.org/edition-guide/rust-2024/)
+[![Platform](https://img.shields.io/badge/platform-windows-0078D6)](https://github.com/MihaiStreames/daw-presence/issues/1)
+[![Release](https://img.shields.io/github/v/release/MihaiStreames/daw-presence?label=release)](https://github.com/MihaiStreames/daw-presence/releases)
+[![CI](https://github.com/MihaiStreames/daw-presence/actions/workflows/ci.yml/badge.svg)](https://github.com/MihaiStreames/daw-presence/actions/workflows/ci.yml)
+[![License](https://img.shields.io/github/license/MihaiStreames/daw-presence?label=license)](LICENSE)
 
 <div align="center">
   <table><tr>
