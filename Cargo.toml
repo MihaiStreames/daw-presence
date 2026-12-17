@@ -47,7 +47,7 @@ wildcard_imports         = "allow"
 confy                 = "2.0.0"
 crossbeam-channel     = "0.5.17"
 discord-rich-presence = "1.1.0"
-fancy-regex           = { version = "0.20.0", default-features = false, features = ["std", "unicode", "variable-lookbehinds"] }
+fancy-regex           = { version = "0.21.0", default-features = false, features = ["std", "unicode", "variable-lookbehinds"] }
 iced                  = { version = "0.14.0", default-features = false, features = ["crisp", "smol", "tiny-skia"] }
 image                 = { version = "0.25.10", default-features = false, features = ["ico", "png"] }
 serde                 = { version = "1.0.229", features = ["derive"] }
