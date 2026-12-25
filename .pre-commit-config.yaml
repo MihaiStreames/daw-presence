@@ -18,7 +18,7 @@ repos:
         priority: 0
 
   - repo: https://github.com/rbubley/mirrors-prettier
-    rev: c035d5c3fc2ce295b961030061d09de67d9203dc  # frozen: v3.10.1
+    rev: 95bfc3e4fe1aaeb838617a6f0c949684b2b84e91  # frozen: v3.10.3
     hooks:
       - id: prettier
         types_or: [json, yaml]
