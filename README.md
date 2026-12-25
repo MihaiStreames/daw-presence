@@ -1,6 +1,6 @@
 # <img src="https://github.com/MihaiStreames/DAWPresence/raw/master/assets/app/main.png?raw=true" alt="DAWPresence icon" height="28" width="28"> DAWPresence
 
-Discord Rich Presence for your DAW. Polls running processes, extracts the project name from the window title, and pushes it to Discord. Under 2 MB, no runtime deps, no bloat.
+Polls running processes, extracts the project name from the window title, and pushes it to Discord.
 
 [![Rust](https://img.shields.io/badge/2024-dea184?logo=rust&logoColor=white)](https://doc.rust-lang.org/edition-guide/rust-2024/)
 [![Platform](https://img.shields.io/badge/platform-windows-0078d6)](https://github.com/MihaiStreames/daw-presence/issues/1)
